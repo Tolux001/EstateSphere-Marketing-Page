@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Delete your account — EstateSphere</title>
+		<meta
+			name="description"
+			content="Delete your EstateSphere account in the app, or send a deletion request here. Your contact details are erased 30 days after you confirm." />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap"
+			rel="stylesheet" />
+		<link rel="stylesheet" href="styles.css" />
+		<link rel="stylesheet" href="legal.css" />
+	</head>
+	<body class="legal-page">
+		<header class="site-header is-scrolled">
+			<div class="container header-inner">
+				<a href="index.html" class="brand" aria-label="EstateSphere home">
+					<span class="brand-mark" aria-hidden="true">
+						<svg viewBox="0 0 32 32" fill="none">
+							<path
+								d="M16 4 5 12v16h22V12L16 4Z"
+								stroke="currentColor"
+								stroke-width="2"
+								stroke-linejoin="round" />
+							<path
+								d="M16 21a5 5 0 1 0 0-10 5 5 0 0 0 0 10Z"
+								stroke="currentColor"
+								stroke-width="2" />
+							<path
+								d="M4 27h24"
+								stroke="currentColor"
+								stroke-width="2"
+								stroke-linecap="round" />
+						</svg>
+					</span>
+					<span class="brand-name">Estate<span>Sphere</span></span>
+				</a>
+
+				<nav class="legal-nav">
+					<a href="index.html">Home</a>
+					<a href="privacy.html">Privacy</a>
+					<a href="delete-account.html" aria-current="page">Delete account</a>
+					<a href="index.html#get-started" class="btn btn-small btn-dark"
+						>Get the app</a
+					>
+				</nav>
+			</div>
+		</header>
+
+		<main>
+			<section class="legal-hero">
+				<div class="container">
+					<p class="eyebrow light"><span class="dot"></span> Your account</p>
+					<h1>Delete your account</h1>
+					<p class="legal-lede">
+						You can leave EstateSphere at any time. Delete the account in the
+						app, or send a request here if you cannot open the app.
+					</p>
+					<div class="legal-meta">
+						<span class="meta-pill">Takes effect after 30 days</span>
+						<span class="meta-pill">Sign in again to cancel</span>
+					</div>
+				</div>
+			</section>
+
+			<div class="container legal-body">
+				<nav class="toc" aria-label="On this page">
+					<p class="toc-label">On this page</p>
+					<ol>
+						<li><a href="#in-the-app">Delete in the app</a></li>
+						<li><a href="#request">Send a request</a></li>
+						<li><a href="#what-happens">What happens next</a></li>
+						<li><a href="#keep">What we must keep</a></li>
+					</ol>
+				</nav>
+
+				<article class="legal-content">
+					<section id="in-the-app">
+						<h2>1. Delete in the app</h2>
+						<p>This is the fastest way. You need your password.</p>
+						<ol class="step-list">
+							<li>
+								<span class="step-mark">1</span>
+								<div>
+									<h3>Open Settings</h3>
+									<p>Tap the profile icon, then <strong>Settings</strong>.</p>
+								</div>
+							</li>
+							<li>
+								<span class="step-mark">2</span>
+								<div>
+									<h3>Go to Account</h3>
+									<p>
+										Tap <strong>Account</strong>, then
+										<strong>Delete account</strong>.
+									</p>
+								</div>
+							</li>
+							<li>
+								<span class="step-mark">3</span>
+								<div>
+									<h3>Confirm</h3>
+									<p>Enter your password. The app stops your access at once.</p>
+								</div>
+							</li>
+						</ol>
+						<p class="inline-note">
+							Changed your mind? Sign in again within 30 days and the deletion
+							is cancelled.
+						</p>
+					</section>
+
+					<section id="request">
+						<h2>2. Send a request</h2>
+						<p>
+							Cannot open the app, or lost your password? Fill this form. We
+							match the details to your account, then start the 30-day
+							countdown.
+						</p>
+
+						<div class="form-shell">
+							<form class="delete-form" data-delete-form novalidate>
+								<div class="field">
+									<label for="account-email">Account email</label>
+									<input
+										type="email"
+										id="account-email"
+										name="email"
+										placeholder="you@example.com"
+										autocomplete="email"
+										required />
+								</div>
+
+								<div class="field">
+									<label for="account-phone"
+										>Phone number on the account
+										<span class="optional">(optional)</span></label
+									>
+									<input
+										type="tel"
+										id="account-phone"
+										name="phone"
+										placeholder="0801 234 5678"
+										autocomplete="tel" />
+								</div>
+
+								<div class="field">
+									<label for="account-estate"
+										>Estate name <span class="optional">(optional)</span></label
+									>
+									<input
+										type="text"
+										id="account-estate"
+										name="estate"
+										placeholder="e.g. Green Park Estate" />
+								</div>
+
+								<div class="field">
+									<label for="account-reason">Why are you leaving?</label>
+									<select id="account-reason" name="reason">
+										<option value="">Choose a reason</option>
+										<option>I moved to another estate</option>
+										<option>I no longer need the app</option>
+										<option>I have a privacy concern</option>
+										<option>I cannot use the app</option>
+										<option>Other</option>
+									</select>
+								</div>
+
+								<label class="check-field">
+									<input
+										type="checkbox"
+										id="account-confirm"
+										name="confirm"
+										required />
+									<span
+										>I understand that my account and contact details are
+										deleted after 30 days, and that this cannot be undone.</span
+									>
+								</label>
+
+								<div class="form-actions">
+									<button type="submit" class="btn btn-primary">
+										Send deletion request
+										<svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+											<path
+												d="M4 10h12M11 5l5 5-5 5"
+												stroke="currentColor"
+												stroke-width="1.8"
+												stroke-linecap="round"
+												stroke-linejoin="round" />
+										</svg>
+									</button>
+									<a href="privacy.html" class="btn btn-ghost"
+										>Read the privacy policy</a
+									>
+								</div>
+
+								<p class="form-note">
+									This page is a preview. The form does not send your details
+									yet. To send a request now, email
+									<a href="mailto:privacy@estatesphere.app"
+										>privacy@estatesphere.app</a
+									>.
+								</p>
+							</form>
+
+							<div
+								class="form-success"
+								data-delete-success
+								hidden
+								aria-live="polite"
+								tabindex="-1">
+								<span class="success-icon" aria-hidden="true">
+									<svg viewBox="0 0 24 24" fill="none">
+										<path
+											d="M5 12.5 10 17l9-10"
+											stroke="currentColor"
+											stroke-width="2.2"
+											stroke-linecap="round"
+											stroke-linejoin="round" />
+									</svg>
+								</span>
+								<h3>Request ready</h3>
+								<p>
+									We would start the 30-day countdown for
+									<strong data-delete-email>your account</strong>. Sign in again
+									in that time to cancel.
+								</p>
+								<p class="success-note">
+									Nothing was sent, because this page is a preview.
+								</p>
+								<button type="button" class="btn btn-ghost" data-delete-reset>
+									Start again
+								</button>
+							</div>
+						</div>
+					</section>
+
+					<section id="what-happens">
+						<h2>3. What happens next</h2>
+						<ol class="step-list">
+							<li>
+								<span class="step-mark">1</span>
+								<div>
+									<h3>Day 0</h3>
+									<p>We confirm the request and stop your access to the app.</p>
+								</div>
+							</li>
+							<li>
+								<span class="step-mark">2</span>
+								<div>
+									<h3>Days 1 to 30</h3>
+									<p>
+										Your account waits. Sign in again and the deletion is
+										cancelled.
+									</p>
+								</div>
+							</li>
+							<li>
+								<span class="step-mark">3</span>
+								<div>
+									<h3>Day 30</h3>
+									<p>
+										We erase your contact details and remove you from your
+										household. We stop all notifications.
+									</p>
+								</div>
+							</li>
+						</ol>
+					</section>
+
+					<section id="keep">
+						<h2>4. What we must keep</h2>
+						<p>
+							Some records stay after your account closes. Nigerian law requires
+							them, and your estate needs them for safety.
+						</p>
+						<ul class="legal-list">
+							<li>
+								Bills, payments and receipts. Nigerian financial law sets how
+								long we keep these.
+							</li>
+							<li>
+								Gate and visitor records. We keep them while the estate needs
+								them for safety.
+							</li>
+							<li>Records of a complaint or a legal claim, until it closes.</li>
+						</ul>
+						<p>
+							We remove your name and contact details from these records where
+							we can. We keep the rest because the estate and the law need it.
+						</p>
+						<div class="callout">
+							<h3>Need help?</h3>
+							<p>
+								Email
+								<a href="mailto:privacy@estatesphere.app"
+									>privacy@estatesphere.app</a
+								>. We answer within 30 days. You can also complain to the
+								Nigeria Data Protection Commission.
+							</p>
+						</div>
+					</section>
+				</article>
+			</div>
+		</main>
+
+		<footer class="site-footer">
+			<div class="container footer-grid">
+				<div class="footer-brand">
+					<a href="index.html" class="brand" aria-label="EstateSphere home">
+						<span class="brand-mark" aria-hidden="true">
+							<svg viewBox="0 0 32 32" fill="none">
+								<path
+									d="M16 4 5 12v16h22V12L16 4Z"
+									stroke="currentColor"
+									stroke-width="2"
+									stroke-linejoin="round" />
+								<path
+									d="M16 21a5 5 0 1 0 0-10 5 5 0 0 0 0 10Z"
+									stroke="currentColor"
+									stroke-width="2" />
+								<path
+									d="M4 27h24"
+									stroke="currentColor"
+									stroke-width="2"
+									stroke-linecap="round" />
+							</svg>
+						</span>
+						<span class="brand-name">Estate<span>Sphere</span></span>
+					</a>
+					<p>
+						One connected community app, built for gated estates in Nigeria.
+					</p>
+				</div>
+
+				<div class="footer-col">
+					<h4>Product</h4>
+					<ul>
+						<li><a href="index.html#features">Features</a></li>
+						<li><a href="index.html#how-it-works">How it works</a></li>
+						<li><a href="index.html#roles">For your estate</a></li>
+					</ul>
+				</div>
+
+				<div class="footer-col">
+					<h4>Company</h4>
+					<ul>
+						<li><a href="privacy.html">Privacy</a></li>
+						<li><a href="delete-account.html">Delete account</a></li>
+						<li><a href="mailto:support@macrotech.com.ng">Contact</a></li>
+						<li><a href="index.html#get-started">Get the app</a></li>
+					</ul>
+				</div>
+
+				<div class="footer-col">
+					<h4>Operated by</h4>
+					<p class="footer-operator">
+						Macrotech Business Solutions Limited<br />
+						Registered in Nigeria
+					</p>
+				</div>
+			</div>
+
+			<div class="container footer-bottom">
+				<p>© <span data-year>2026</span> EstateSphere. All rights reserved.</p>
+				<p>Privacy policy takes effect 9 December 2026.</p>
+			</div>
+		</footer>
+
+		<script src="script.js"></script>
+	</body>
+</html>
