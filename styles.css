@@ -264,6 +264,17 @@ h2 em {
 	font-weight: 700;
 	letter-spacing: -0.02em;
 	font-size: 1.18rem;
+	flex: none;
+}
+
+.brand-name {
+	display: block;
+	line-height: 0;
+}
+.brand-name img {
+	width: 208px;
+	height: auto;
+	mix-blend-mode: multiply;
 }
 
 .brand-mark {
@@ -279,9 +290,6 @@ h2 em {
 .brand-mark svg {
 	width: 23px;
 	height: 23px;
-}
-.brand-name span {
-	color: var(--clay);
 }
 
 .nav-links {
@@ -1391,6 +1399,9 @@ h2 em {
 @media (max-width: 620px) {
 	.container {
 		width: calc(100% - 36px);
+	}
+	.brand-name img {
+		width: 168px;
 	}
 	.section {
 		padding: 68px 0;
