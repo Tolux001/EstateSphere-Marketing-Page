@@ -72,7 +72,17 @@
 								<span class="step-mark">1</span>
 								<div>
 									<h3>Open Settings</h3>
-									<p>Tap the profile icon, then <strong>Settings</strong>.</p>
+									<p>
+										Tap the profile icon, then <strong>Settings</strong>.
+										<button
+											type="button"
+											class="screenshot-trigger"
+											data-open-screenshot
+											data-image="assets/img_11.png"
+											data-title="EstateSphere Settings">
+											View Settings screenshot
+										</button>
+									</p>
 								</div>
 							</li>
 							<li>
@@ -82,6 +92,14 @@
 									<p>
 										Tap <strong>Account</strong>, then
 										<strong>Delete account</strong>.
+										<button
+											type="button"
+											class="screenshot-trigger"
+											data-open-screenshot
+											data-image="assets/img_10.png"
+											data-title="EstateSphere account deletion">
+											View account deletion screenshot
+										</button>
 									</p>
 								</div>
 							</li>
@@ -331,6 +349,22 @@
 				<p>Privacy policy takes effect 9 December 2026.</p>
 			</div>
 		</footer>
+
+		<dialog class="screenshot-modal" data-screenshot-modal>
+			<div class="screenshot-modal__header">
+				<h2 data-screenshot-title>App screenshot</h2>
+				<button
+					type="button"
+					class="screenshot-modal__close"
+					data-close-screenshot
+					aria-label="Close screenshot">
+					&times;
+				</button>
+			</div>
+			<div class="screenshot-modal__body">
+				<img data-screenshot-image src="" alt="" />
+			</div>
+		</dialog>
 
 		<script src="script.js"></script>
 	</body>

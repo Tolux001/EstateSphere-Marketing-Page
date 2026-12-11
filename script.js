@@ -48,6 +48,45 @@ if ("IntersectionObserver" in window) {
 const year = document.querySelector("[data-year]");
 if (year) year.textContent = new Date().getFullYear();
 
+/* Account deletion app screenshots */
+const screenshotModal = document.querySelector("[data-screenshot-modal]");
+
+if (screenshotModal) {
+	const screenshotImage = screenshotModal.querySelector("[data-screenshot-image]");
+	const screenshotTitle = screenshotModal.querySelector("[data-screenshot-title]");
+	const closeButton = screenshotModal.querySelector("[data-close-screenshot]");
+
+	document.querySelectorAll("[data-open-screenshot]").forEach((trigger) => {
+		trigger.addEventListener("click", () => {
+			const image = trigger.dataset.image;
+			const title = trigger.dataset.title || "App screenshot";
+
+			screenshotImage.src = image;
+			screenshotImage.alt = title;
+			screenshotTitle.textContent = title;
+
+			if (typeof screenshotModal.showModal === "function") {
+				screenshotModal.showModal();
+			} else {
+				screenshotModal.setAttribute("open", "");
+			}
+		});
+	});
+
+	closeButton.addEventListener("click", () => screenshotModal.close());
+
+	screenshotModal.addEventListener("click", (event) => {
+		const bounds = screenshotModal.getBoundingClientRect();
+		const outside =
+			event.clientX < bounds.left ||
+			event.clientX > bounds.right ||
+			event.clientY < bounds.top ||
+			event.clientY > bounds.bottom;
+
+		if (outside) screenshotModal.close();
+	});
+}
+
 /* Account deletion request — preview only. Nothing is sent. */
 const deleteForm = document.querySelector("[data-delete-form]");
 const deleteSuccess = document.querySelector("[data-delete-success]");
