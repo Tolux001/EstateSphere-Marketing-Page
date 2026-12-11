@@ -2,6 +2,15 @@ const header = document.querySelector(".site-header");
 const navToggle = document.querySelector(".nav-toggle");
 const navLinks = document.querySelector(".nav-links");
 
+const loginOrigin =
+	window.self !== window.top && document.referrer
+		? new URL(document.referrer).origin
+		: window.location.origin;
+
+document.querySelectorAll("[data-login-link]").forEach((link) => {
+	link.href = new URL("/login", loginOrigin).href;
+});
+
 window.addEventListener("scroll", () => {
 	if (header) header.classList.toggle("is-scrolled", window.scrollY > 12);
 });
