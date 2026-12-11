@@ -982,14 +982,22 @@ h2 em {
 
 .phone {
 	position: relative;
-	width: 250px;
-	height: 380px;
+	width: auto;
+	height: auto;
 	border-radius: 34px;
 	background: #1d4b86;
 	border: 6px solid #1d4b86;
 	box-shadow: 0 40px 70px -30px rgba(0, 0, 0, 0.7);
 	padding: 10px;
 	transform: rotate(3deg);
+}
+
+.phone > img {
+	width: 260px;
+	height: 80vh;
+	object-fit: cover;
+	border-radius: 1em;
+	box-shadow: var(--shadow);
 }
 
 .phone-notch {
